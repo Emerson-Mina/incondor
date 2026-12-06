@@ -4,7 +4,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://incondor.c
 export const COMPANY = {
   name: 'Incondor S.A.S',
   legalName: 'Inversiones El Cóndor de Colombia S.A.S.',
-  slogan: 'La solución al transporte de manera concreta',
+  slogan: 'Tu proyecto, nuestro compromiso',
   description:
     'Transporte terrestre de carga en Villavicencio y todo el país: materiales agregados, mezcla asfáltica, agua, maquinaria pesada y fertilizantes. Empresa habilitada por el Ministerio de Transporte.',
   phone: '+57 608 665 9914',

@@ -25,10 +25,7 @@ export default function MainNav({ groups }: { groups: NavGroup[] }) {
               <ul>
                 {g.items?.map((i) => (
                   <li key={i.href + i.t}>
-                    <Link href={i.href} aria-current={i.href === path ? 'page' : undefined} className={i.d ? '' : 'dd-all'}>
-                      <span className="dd-t">{i.t}</span>
-                      {i.d && <span className="dd-d">{i.d}</span>}
-                    </Link>
+                    <Link href={i.href} aria-current={i.href === path ? 'page' : undefined} className={i.d ? undefined : 'dd-all'}>{i.t}</Link>
                   </li>
                 ))}
               </ul>
